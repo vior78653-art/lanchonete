@@ -17,7 +17,7 @@ package model;
     }
 
         public String getNameInteiro() {
-            return Name + "" +;
+            return Name + " " + Sobrenome;
         }
 
         public void setName(String name) {
